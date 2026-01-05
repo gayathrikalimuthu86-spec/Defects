@@ -1,0 +1,86 @@
+1. Explain in detail about Defect Reporting and its sample template.  
+==>Defect Reporting is the process of identifying, documenting, and tracking defects (bugs) found during software testing.
+==>A defect is any deviation between expected behavior and actual behavior of the application.
+==>Defect reporting helps the development team understand, fix, and verify issues efficiently.
+ Defect ID       : DEF-001
+Defect Title    : Login button not working
+Module          : Login
+Environment     : Windows 10, Chrome v120
+Severity        : Critical
+Priority        : High
+Status          : New
+Assigned To     : Developer Team
+Reported By     : Tester Name
+Reported Date   : 05-01-2026
+Build Version   : v1.2
+Comments        : Under Investigation
+
+2. Difference between Not a Defect and Duplicate Defect. Give some examples.
+ NOt A DEFECT:
+  ==>Issue reported is not actually a defect the system is working as expected.
+  ==>Misunderstanding, incorrect expectation, or requirement confusion.
+  ==>Usually marked “Rejected / Not a Defect”
+  ==>No fix required; educate or clarify.
+EXAMPLE:
+=>Requirement: Password must be minimum 4 characters.
+=>Tester reports: Password allows 4 characters → Defect reported
+=>Status: Not a Defect
+=>Reason: System behaves as per requirement
+DEFECT:
+  ==>Issue reported is already reported before as a defect.
+  ==>Same defect reported multiple times by different testers.
+  ==>Usually marked “Duplicate”
+  ==>No fix required; reference original defect.
+EXAMPLE:
+=>Tester 1: Login button not working on Chrome → DEF-001
+=>Tester 2: Login button not working on Chrome → DEF-005
+=>Status: Duplicate
+=>Action: Link DEF-005 to DEF-001
+
+
+3. What will be the status of defect when the developer accepts the defect and starts to work on it?
+   In Defect Life Cycle, when a developer accepts a defect and starts working on fixing it, 
+the status of the defect becomes:
+  New / Submitted → Tester reports defect.
+  Assigned → Team lead / manager assigns defect to a developer.
+  Open → Developer has accepted the defect and is actively working on fixing it.
+  Fixed / Resolved → Developer has corrected the issue and code is ready for retesting.
+***Open = Developer is working on the defect.
+
+4. If a tester tests the fix of a defect and found that it is not fixed. He will change the defect status to which state and why?
+   When a tester tests a defect that was supposed to be fixed and finds that it is still not fixed, the defect status is changed to:
+****Reopen = Fix did not work; defect goes back to developer.
+Fixed / Resolved → Developer claims the defect is fixed.
+Retesting → Tester verifies the fix.
+If the issue still exists, it is not resolved.
+The tester marks it as Reopen so that the developer knows to fix it again.
+
+5. Difference between Defect and Failure with examples.
+DEFECT:
+==>A defect is a flaw, error, or fault in the software that may cause the system to behave incorrectly.
+==>During testing or code review, before release.
+==>Code allows password length < 4 characters, which violates requirement.
+==>Found by tester or developer by inspecting code or testing.
+EXAMPLE:
+Requirement: Password must be minimum 6 characters.
+Code written: Allows passwords of 4 characters.
+Defect: Logic in code allows less than 6 characters.
+
+FAILURE:
+==>A failure is the actual incorrect behavior experienced by the user when the software is executed.
+==>During execution of the software, can be during testing or in production.
+==>User enters password with 3 characters → login succeeds (unexpectedly) → failure occurs.
+==>Observed by user or tester when running the software.
+EXAMPLE:
+Tester enters password of 4 characters and logs in successfully.
+Observed Behavior: Login succeeded (incorrectly).
+Failure: System did not behave as expected.
+
+
+
+
+
+
+
+
+
